@@ -1,0 +1,24 @@
+# Виртуальное окружение
+venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Файлы зависимостей 
+Pipfile.lock
+poetry.lock
+
+# Секреты и конфиги
+.env
+*.pem
+*.key
+
+# Логи
+*.log
+
+# Временные файлы
+tmp/
+temp/
+*.tmp

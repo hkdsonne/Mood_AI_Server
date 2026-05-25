@@ -1,0 +1,1 @@
+{"feature_columns": ["tempo", "rms_mean", "rms_std", "centroid_mean", "bandwidth_mean", "rolloff_mean", "zcr_mean", "mfcc_1_mean", "mfcc_2_mean", "mfcc_3_mean", "mfcc_4_mean", "mfcc_5_mean", "chroma_mean", "harmonic_ratio"], "mood_list": ["calm_relaxing", "cinematic", "dark_heavy", "epic_powerful", "happy_upbeat", "love_romantic", "sad_melancholic"], "threshold": 0.2}
